@@ -1,0 +1,601 @@
+texto_incidencia,sistema,usuario_vip,usuarios_afectados,hora_reporte,prioridad
+Error de permisos en modulo de consultas del ERP lento,Hardware,1,5,14,Media
+Solicito acceso a carpeta compartida de lectura consulta,Hardware,0,1,22,Baja
+Caida total de VPN y no puedo conectarme a reunion urgente con cliente,Red,0,53,14,Alta
+Fallo intermitente al abrir archivo compartido en red local,Red,1,2,11,Media
+Consulta sobre configuracion de fondo de pantalla y notificaciones consulta,Hardware,0,1,6,Baja
+Servidor de facturacion caido y todo el departamento bloqueado,Red,1,8,19,Alta
+Error de permisos en modulo de consultas del ERP,Red,0,5,8,Media
+Fallo intermitente al abrir archivo compartido en red local,ERP,1,1,11,Media
+Icono de aplicacion desactualizado en el escritorio,VPN,0,1,19,Baja
+Duda sobre como cambiar la firma del correo corporativo,Correo,0,1,18,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,Red,0,1,19,Baja
+Base de datos del ERP bloqueada en hora de cierre critico critico,VPN,0,12,15,Alta
+Error de permisos en modulo de consultas del ERP lento,VPN,0,3,16,Media
+No puedo sincronizar el calendario en el movil desde esta manana error,ERP,1,6,16,Media
+Solicito acceso a carpeta compartida de lectura,Red,0,1,19,Baja
+Error menor de visualizacion en reporte mensual no urgente consulta,Hardware,0,1,11,Baja
+La impresora de planta devuelve error de cola de impresion lento,Red,0,7,9,Media
+Solicito acceso a carpeta compartida de lectura,Hardware,0,1,15,Baja
+Fallo intermitente al abrir archivo compartido en red local lento,ERP,0,3,9,Media
+No puedo sincronizar el calendario en el movil desde esta manana error,Hardware,0,9,8,Media
+El cliente de correo tarda varios minutos en cargar carpetas error,ERP,0,9,9,Media
+Duda sobre como cambiar la firma del correo corporativo consulta,Correo,0,1,7,Baja
+Posible ataque de phishing tras abrir enlace sospechoso en correo,ERP,0,38,12,Alta
+Base de datos del ERP bloqueada en hora de cierre critico critico,Red,1,78,10,Alta
+Error de permisos en modulo de consultas del ERP error,Correo,0,9,18,Media
+Icono de aplicacion desactualizado en el escritorio duda,Hardware,0,1,16,Baja
+Duda sobre como cambiar la firma del correo corporativo consulta,Correo,0,1,11,Baja
+Duda sobre como cambiar la firma del correo corporativo duda,Red,0,1,7,Baja
+Solicito acceso a carpeta compartida de lectura,Hardware,0,1,19,Baja
+El cliente de correo tarda varios minutos en cargar carpetas lento,Red,0,3,17,Media
+Error de permisos en modulo de consultas del ERP error,Hardware,0,2,14,Media
+Caida total de VPN y no puedo conectarme a reunion urgente con cliente,ERP,1,63,14,Alta
+Icono de aplicacion desactualizado en el escritorio consulta,VPN,1,1,18,Baja
+Solicito acceso a carpeta compartida de lectura,Correo,0,1,6,Baja
+Icono de aplicacion desactualizado en el escritorio consulta,ERP,0,1,6,Baja
+Error menor de visualizacion en reporte mensual no urgente,Correo,0,1,7,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,Correo,0,1,14,Baja
+Solicito acceso a carpeta compartida de lectura duda,VPN,0,1,13,Baja
+Error menor de visualizacion en reporte mensual no urgente duda,VPN,0,1,10,Baja
+No puedo sincronizar el calendario en el movil desde esta manana,ERP,0,3,13,Media
+Icono de aplicacion desactualizado en el escritorio,Correo,0,1,10,Baja
+El cliente de correo tarda varios minutos en cargar carpetas intermitente,Hardware,0,7,11,Media
+Error de permisos en modulo de consultas del ERP intermitente,VPN,0,8,16,Media
+Duda sobre como cambiar la firma del correo corporativo,VPN,0,1,6,Baja
+No puedo sincronizar el calendario en el movil desde esta manana intermitente,Correo,0,1,9,Media
+Fallo intermitente al abrir archivo compartido en red local lento,Correo,0,6,10,Media
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,VPN,0,1,20,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones,Correo,0,1,22,Baja
+La impresora de planta devuelve error de cola de impresion lento,Red,0,3,19,Media
+Error menor de visualizacion en reporte mensual no urgente consulta,Correo,0,1,22,Baja
+Solicito acceso a carpeta compartida de lectura consulta,Hardware,0,1,11,Baja
+Icono de aplicacion desactualizado en el escritorio,Correo,0,1,13,Baja
+No puedo sincronizar el calendario en el movil desde esta manana lento,Correo,0,7,9,Media
+Fallo intermitente al abrir archivo compartido en red local intermitente,Hardware,0,8,11,Media
+Error de permisos en modulo de consultas del ERP lento,ERP,0,7,9,Media
+Fallo intermitente al abrir archivo compartido en red local error,Correo,0,2,19,Media
+Duda sobre como cambiar la firma del correo corporativo duda,VPN,1,1,15,Baja
+La impresora de planta devuelve error de cola de impresion lento,Red,1,2,12,Media
+Duda sobre como cambiar la firma del correo corporativo duda,Correo,0,1,16,Baja
+Icono de aplicacion desactualizado en el escritorio,Correo,0,1,22,Baja
+No puedo sincronizar el calendario en el movil desde esta manana,ERP,0,1,18,Media
+Error menor de visualizacion en reporte mensual no urgente duda,Hardware,0,1,10,Baja
+La impresora de planta devuelve error de cola de impresion error,Hardware,0,7,14,Media
+Fallo intermitente al abrir archivo compartido en red local,Red,0,9,14,Media
+No puedo sincronizar el calendario en el movil desde esta manana,Hardware,0,4,12,Media
+No puedo sincronizar el calendario en el movil desde esta manana error,Red,0,2,16,Media
+No puedo sincronizar el calendario en el movil desde esta manana,Red,0,7,10,Media
+Error menor de visualizacion en reporte mensual no urgente duda,Red,0,1,11,Baja
+Error menor de visualizacion en reporte mensual no urgente duda,Red,0,1,18,Baja
+Icono de aplicacion desactualizado en el escritorio,Hardware,0,1,15,Baja
+Error menor de visualizacion en reporte mensual no urgente,Correo,0,1,15,Baja
+Error menor de visualizacion en reporte mensual no urgente consulta,Hardware,0,1,6,Baja
+Posible ataque de phishing tras abrir enlace sospechoso en correo critico,VPN,1,60,20,Alta
+Error menor de visualizacion en reporte mensual no urgente duda,Red,0,1,18,Baja
+Solicito acceso a carpeta compartida de lectura duda,Hardware,0,1,12,Baja
+Duda sobre como cambiar la firma del correo corporativo consulta,Red,0,1,16,Baja
+Duda sobre como cambiar la firma del correo corporativo consulta,Correo,0,1,19,Baja
+La impresora de planta devuelve error de cola de impresion,Hardware,0,2,8,Media
+Fallo intermitente al abrir archivo compartido en red local,VPN,0,3,15,Media
+La impresora de planta devuelve error de cola de impresion lento,Correo,0,3,13,Media
+No puedo sincronizar el calendario en el movil desde esta manana error,Correo,0,5,8,Media
+Duda sobre como cambiar la firma del correo corporativo,Hardware,0,1,22,Baja
+No puedo sincronizar el calendario en el movil desde esta manana error,Correo,0,3,17,Media
+Error menor de visualizacion en reporte mensual no urgente,Red,1,1,16,Baja
+Solicito acceso a carpeta compartida de lectura,VPN,0,1,22,Baja
+Solicito acceso a carpeta compartida de lectura,Hardware,0,1,19,Baja
+Fallo intermitente al abrir archivo compartido en red local error,ERP,0,6,8,Media
+Icono de aplicacion desactualizado en el escritorio duda,Red,0,1,8,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,Correo,0,1,20,Baja
+Duda sobre como cambiar la firma del correo corporativo duda,Hardware,0,1,18,Baja
+Error menor de visualizacion en reporte mensual no urgente consulta,Correo,0,1,18,Baja
+La impresora de planta devuelve error de cola de impresion error,Hardware,0,3,15,Media
+Duda sobre como cambiar la firma del correo corporativo consulta,Correo,0,1,13,Baja
+Error menor de visualizacion en reporte mensual no urgente duda,Red,0,1,15,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones consulta,Correo,0,1,10,Baja
+Error de permisos en modulo de consultas del ERP error,Red,0,3,14,Media
+Icono de aplicacion desactualizado en el escritorio duda,ERP,0,1,20,Baja
+Solicito acceso a carpeta compartida de lectura consulta,Correo,1,1,8,Baja
+Icono de aplicacion desactualizado en el escritorio duda,Red,0,1,12,Baja
+Base de datos del ERP bloqueada en hora de cierre critico urgente,VPN,0,20,12,Alta
+Caida total de VPN y no puedo conectarme a reunion urgente con cliente bloqueado,VPN,1,73,8,Alta
+Error de permisos en modulo de consultas del ERP,ERP,0,4,18,Media
+Duda sobre como cambiar la firma del correo corporativo,Hardware,0,1,19,Baja
+Caida total de VPN y no puedo conectarme a reunion urgente con cliente,Correo,0,46,7,Alta
+La impresora de planta devuelve error de cola de impresion lento,Hardware,0,1,17,Media
+Fallo intermitente al abrir archivo compartido en red local error,Correo,1,5,13,Media
+Consulta sobre configuracion de fondo de pantalla y notificaciones consulta,VPN,1,1,10,Baja
+Error menor de visualizacion en reporte mensual no urgente duda,ERP,0,1,7,Baja
+Duda sobre como cambiar la firma del correo corporativo,Hardware,0,1,8,Baja
+Perdida de conexion de red en toda la oficina con decenas de usuarios afectados caido,Red,1,28,11,Alta
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,ERP,1,1,16,Baja
+Solicito acceso a carpeta compartida de lectura,Correo,0,1,22,Baja
+Icono de aplicacion desactualizado en el escritorio,ERP,0,1,6,Baja
+Fallo intermitente al abrir archivo compartido en red local intermitente,Red,0,7,15,Media
+Solicito acceso a carpeta compartida de lectura,Red,0,1,18,Baja
+Servidor de facturacion caido y todo el departamento bloqueado bloqueado,ERP,1,35,15,Alta
+Fallo intermitente al abrir archivo compartido en red local error,ERP,0,9,12,Media
+Fallo intermitente al abrir archivo compartido en red local intermitente,ERP,0,4,17,Media
+Solicito acceso a carpeta compartida de lectura consulta,Hardware,0,1,17,Baja
+No puedo sincronizar el calendario en el movil desde esta manana,Correo,0,2,17,Media
+Error de permisos en modulo de consultas del ERP,Correo,0,2,9,Media
+La impresora de planta devuelve error de cola de impresion,VPN,0,3,16,Media
+Error menor de visualizacion en reporte mensual no urgente,Correo,0,1,15,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones consulta,Hardware,0,1,22,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,Correo,1,1,14,Baja
+Icono de aplicacion desactualizado en el escritorio,VPN,0,1,17,Baja
+Error menor de visualizacion en reporte mensual no urgente,Hardware,0,1,8,Baja
+Error menor de visualizacion en reporte mensual no urgente,Correo,0,1,20,Baja
+Icono de aplicacion desactualizado en el escritorio consulta,Hardware,0,1,19,Baja
+El cliente de correo tarda varios minutos en cargar carpetas,Red,1,9,19,Media
+Duda sobre como cambiar la firma del correo corporativo consulta,Hardware,0,1,18,Baja
+Posible ataque de phishing tras abrir enlace sospechoso en correo caido,ERP,0,50,16,Alta
+La impresora de planta devuelve error de cola de impresion error,Correo,0,4,12,Media
+Solicito acceso a carpeta compartida de lectura consulta,Red,0,1,15,Baja
+La impresora de planta devuelve error de cola de impresion,Correo,0,1,9,Media
+Solicito acceso a carpeta compartida de lectura consulta,Hardware,0,1,8,Baja
+Servidor de facturacion caido y todo el departamento bloqueado urgente,Correo,0,75,9,Alta
+Icono de aplicacion desactualizado en el escritorio,Hardware,1,1,10,Baja
+Fallo intermitente al abrir archivo compartido en red local error,VPN,0,1,10,Media
+Icono de aplicacion desactualizado en el escritorio,Hardware,0,1,21,Baja
+Error menor de visualizacion en reporte mensual no urgente duda,Correo,0,1,14,Baja
+Solicito acceso a carpeta compartida de lectura consulta,Hardware,0,1,14,Baja
+Base de datos del ERP bloqueada en hora de cierre critico caido,Correo,1,12,8,Alta
+Fallo intermitente al abrir archivo compartido en red local intermitente,Red,0,3,13,Media
+Icono de aplicacion desactualizado en el escritorio duda,VPN,0,1,18,Baja
+Solicito acceso a carpeta compartida de lectura,Red,0,1,19,Baja
+Icono de aplicacion desactualizado en el escritorio,Correo,0,1,18,Baja
+Duda sobre como cambiar la firma del correo corporativo duda,Red,0,1,14,Baja
+Error menor de visualizacion en reporte mensual no urgente duda,VPN,0,1,11,Baja
+Solicito acceso a carpeta compartida de lectura consulta,VPN,0,1,7,Baja
+El cliente de correo tarda varios minutos en cargar carpetas lento,Hardware,0,4,15,Media
+Base de datos del ERP bloqueada en hora de cierre critico critico,VPN,0,9,19,Alta
+Error menor de visualizacion en reporte mensual no urgente consulta,ERP,0,1,6,Baja
+El cliente de correo tarda varios minutos en cargar carpetas,Hardware,0,4,11,Media
+Solicito acceso a carpeta compartida de lectura consulta,Hardware,0,1,14,Baja
+La impresora de planta devuelve error de cola de impresion,Correo,0,6,17,Media
+Duda sobre como cambiar la firma del correo corporativo consulta,VPN,0,1,8,Baja
+No puedo sincronizar el calendario en el movil desde esta manana intermitente,Correo,1,8,18,Media
+Error de permisos en modulo de consultas del ERP,ERP,0,6,10,Media
+Error de permisos en modulo de consultas del ERP intermitente,Red,0,9,15,Media
+Icono de aplicacion desactualizado en el escritorio consulta,Correo,0,1,17,Baja
+Posible ataque de phishing tras abrir enlace sospechoso en correo bloqueado,ERP,1,32,16,Alta
+Duda sobre como cambiar la firma del correo corporativo duda,VPN,0,1,12,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones consulta,ERP,0,1,10,Baja
+Error de permisos en modulo de consultas del ERP intermitente,ERP,0,7,11,Media
+Icono de aplicacion desactualizado en el escritorio,Correo,0,1,16,Baja
+Error de permisos en modulo de consultas del ERP,VPN,0,1,15,Media
+Fallo intermitente al abrir archivo compartido en red local error,Correo,1,6,9,Media
+Error menor de visualizacion en reporte mensual no urgente duda,Red,0,1,14,Baja
+Servidor de facturacion caido y todo el departamento bloqueado urgente,ERP,0,27,16,Alta
+Solicito acceso a carpeta compartida de lectura duda,VPN,0,1,7,Baja
+Icono de aplicacion desactualizado en el escritorio consulta,Correo,0,1,8,Baja
+Solicito acceso a carpeta compartida de lectura duda,Correo,0,1,14,Baja
+Servidor de facturacion caido y todo el departamento bloqueado,ERP,0,24,18,Alta
+Duda sobre como cambiar la firma del correo corporativo consulta,VPN,0,1,21,Baja
+Duda sobre como cambiar la firma del correo corporativo,Hardware,0,1,9,Baja
+Error menor de visualizacion en reporte mensual no urgente consulta,Red,0,1,18,Baja
+Base de datos del ERP bloqueada en hora de cierre critico bloqueado,VPN,0,9,11,Alta
+Base de datos del ERP bloqueada en hora de cierre critico,ERP,1,74,9,Alta
+Error de permisos en modulo de consultas del ERP,ERP,0,3,19,Media
+Servidor de facturacion caido y todo el departamento bloqueado caido,ERP,1,40,8,Alta
+Servidor de facturacion caido y todo el departamento bloqueado urgente,VPN,0,64,19,Alta
+Icono de aplicacion desactualizado en el escritorio duda,Correo,0,1,13,Baja
+Error menor de visualizacion en reporte mensual no urgente,Red,1,1,16,Baja
+La impresora de planta devuelve error de cola de impresion error,Correo,0,9,14,Media
+El cliente de correo tarda varios minutos en cargar carpetas,Hardware,0,4,11,Media
+Solicito acceso a carpeta compartida de lectura consulta,Correo,0,1,11,Baja
+Icono de aplicacion desactualizado en el escritorio,Correo,0,1,18,Baja
+El cliente de correo tarda varios minutos en cargar carpetas,Hardware,0,5,17,Media
+Error menor de visualizacion en reporte mensual no urgente consulta,Hardware,0,1,22,Baja
+Perdida de conexion de red en toda la oficina con decenas de usuarios afectados bloqueado,ERP,1,75,19,Alta
+Error menor de visualizacion en reporte mensual no urgente,VPN,0,1,6,Baja
+Icono de aplicacion desactualizado en el escritorio,VPN,0,1,8,Baja
+La impresora de planta devuelve error de cola de impresion,ERP,0,5,14,Media
+Error menor de visualizacion en reporte mensual no urgente,Red,0,1,11,Baja
+Icono de aplicacion desactualizado en el escritorio,Correo,0,1,13,Baja
+No puedo sincronizar el calendario en el movil desde esta manana,ERP,1,5,8,Media
+Perdida de conexion de red en toda la oficina con decenas de usuarios afectados,VPN,1,69,20,Alta
+Icono de aplicacion desactualizado en el escritorio duda,Correo,0,1,12,Baja
+Icono de aplicacion desactualizado en el escritorio duda,Hardware,1,1,18,Baja
+Error de permisos en modulo de consultas del ERP intermitente,Correo,0,4,9,Media
+Base de datos del ERP bloqueada en hora de cierre critico critico,Red,0,64,16,Alta
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,VPN,0,1,20,Baja
+Icono de aplicacion desactualizado en el escritorio,Hardware,0,1,16,Baja
+Duda sobre como cambiar la firma del correo corporativo duda,Hardware,0,1,12,Baja
+Icono de aplicacion desactualizado en el escritorio consulta,ERP,0,1,13,Baja
+Icono de aplicacion desactualizado en el escritorio duda,Correo,0,1,9,Baja
+Error de permisos en modulo de consultas del ERP intermitente,ERP,1,4,19,Media
+Duda sobre como cambiar la firma del correo corporativo duda,Hardware,0,1,21,Baja
+Solicito acceso a carpeta compartida de lectura consulta,ERP,0,1,13,Baja
+El cliente de correo tarda varios minutos en cargar carpetas intermitente,Red,1,6,8,Media
+Fallo intermitente al abrir archivo compartido en red local error,Correo,1,4,8,Media
+Error menor de visualizacion en reporte mensual no urgente consulta,Red,0,1,10,Baja
+No puedo sincronizar el calendario en el movil desde esta manana,Correo,0,8,8,Media
+Error de permisos en modulo de consultas del ERP intermitente,Correo,0,6,19,Media
+No puedo sincronizar el calendario en el movil desde esta manana error,Correo,0,9,14,Media
+Duda sobre como cambiar la firma del correo corporativo consulta,VPN,0,1,22,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones,Red,1,1,16,Baja
+Servidor de facturacion caido y todo el departamento bloqueado bloqueado,VPN,1,75,11,Alta
+Solicito acceso a carpeta compartida de lectura duda,Red,1,1,15,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,ERP,0,1,20,Baja
+Solicito acceso a carpeta compartida de lectura,Correo,0,1,12,Baja
+No puedo sincronizar el calendario en el movil desde esta manana,Hardware,0,2,19,Media
+Perdida de conexion de red en toda la oficina con decenas de usuarios afectados critico,VPN,0,69,9,Alta
+Error menor de visualizacion en reporte mensual no urgente,Correo,0,1,17,Baja
+Base de datos del ERP bloqueada en hora de cierre critico urgente,VPN,0,78,11,Alta
+Error menor de visualizacion en reporte mensual no urgente duda,Correo,0,1,7,Baja
+Error de permisos en modulo de consultas del ERP lento,ERP,0,8,10,Media
+Error de permisos en modulo de consultas del ERP intermitente,ERP,1,6,19,Media
+Solicito acceso a carpeta compartida de lectura duda,VPN,0,1,12,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones consulta,Correo,0,1,22,Baja
+Icono de aplicacion desactualizado en el escritorio duda,Correo,0,1,9,Baja
+Caida total de VPN y no puedo conectarme a reunion urgente con cliente caido,ERP,0,55,17,Alta
+Error de permisos en modulo de consultas del ERP intermitente,Red,0,2,17,Media
+Posible ataque de phishing tras abrir enlace sospechoso en correo bloqueado,ERP,1,42,20,Alta
+La impresora de planta devuelve error de cola de impresion error,ERP,0,9,19,Media
+Error menor de visualizacion en reporte mensual no urgente,Hardware,0,1,7,Baja
+Fallo intermitente al abrir archivo compartido en red local error,VPN,1,1,13,Media
+Error menor de visualizacion en reporte mensual no urgente,ERP,0,1,19,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,Hardware,0,1,17,Baja
+Fallo intermitente al abrir archivo compartido en red local error,Red,0,3,12,Media
+Fallo intermitente al abrir archivo compartido en red local lento,Hardware,1,7,12,Media
+Icono de aplicacion desactualizado en el escritorio,Red,0,1,6,Baja
+Icono de aplicacion desactualizado en el escritorio duda,Correo,0,1,13,Baja
+No puedo sincronizar el calendario en el movil desde esta manana intermitente,Correo,0,2,16,Media
+Base de datos del ERP bloqueada en hora de cierre critico,VPN,0,12,20,Alta
+No puedo sincronizar el calendario en el movil desde esta manana intermitente,Correo,0,3,14,Media
+Error menor de visualizacion en reporte mensual no urgente consulta,Hardware,0,1,20,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,ERP,0,1,12,Baja
+Solicito acceso a carpeta compartida de lectura duda,Correo,0,1,18,Baja
+Error de permisos en modulo de consultas del ERP,VPN,0,7,10,Media
+Posible ataque de phishing tras abrir enlace sospechoso en correo,Red,0,61,13,Alta
+Solicito acceso a carpeta compartida de lectura consulta,Correo,0,1,10,Baja
+Icono de aplicacion desactualizado en el escritorio,Correo,0,1,21,Baja
+Duda sobre como cambiar la firma del correo corporativo consulta,Correo,0,1,11,Baja
+El cliente de correo tarda varios minutos en cargar carpetas lento,Correo,0,9,10,Media
+Fallo intermitente al abrir archivo compartido en red local intermitente,Red,0,6,15,Media
+Error menor de visualizacion en reporte mensual no urgente,Red,0,1,13,Baja
+Error menor de visualizacion en reporte mensual no urgente,Hardware,0,1,21,Baja
+No puedo sincronizar el calendario en el movil desde esta manana error,VPN,0,5,13,Media
+Icono de aplicacion desactualizado en el escritorio,Hardware,0,1,16,Baja
+Error de permisos en modulo de consultas del ERP,Correo,0,1,8,Media
+Consulta sobre configuracion de fondo de pantalla y notificaciones consulta,Red,0,1,22,Baja
+Solicito acceso a carpeta compartida de lectura duda,ERP,0,1,19,Baja
+Perdida de conexion de red en toda la oficina con decenas de usuarios afectados critico,VPN,1,75,15,Alta
+Solicito acceso a carpeta compartida de lectura duda,Correo,0,1,8,Baja
+Error menor de visualizacion en reporte mensual no urgente,ERP,0,1,6,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones,Correo,0,1,9,Baja
+Solicito acceso a carpeta compartida de lectura,Red,0,1,11,Baja
+Error menor de visualizacion en reporte mensual no urgente duda,Correo,0,1,19,Baja
+Error menor de visualizacion en reporte mensual no urgente duda,Correo,0,1,22,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,Hardware,0,1,10,Baja
+Solicito acceso a carpeta compartida de lectura consulta,Red,0,1,17,Baja
+El cliente de correo tarda varios minutos en cargar carpetas intermitente,Red,0,6,10,Media
+Error de permisos en modulo de consultas del ERP error,Hardware,0,5,9,Media
+Solicito acceso a carpeta compartida de lectura consulta,Correo,0,1,18,Baja
+Duda sobre como cambiar la firma del correo corporativo,ERP,0,1,18,Baja
+Icono de aplicacion desactualizado en el escritorio consulta,Hardware,1,1,16,Baja
+Posible ataque de phishing tras abrir enlace sospechoso en correo,ERP,1,10,10,Alta
+Perdida de conexion de red en toda la oficina con decenas de usuarios afectados urgente,Red,0,36,13,Alta
+Solicito acceso a carpeta compartida de lectura consulta,Correo,0,1,10,Baja
+Duda sobre como cambiar la firma del correo corporativo duda,Red,0,1,19,Baja
+Solicito acceso a carpeta compartida de lectura consulta,Correo,0,1,10,Baja
+Duda sobre como cambiar la firma del correo corporativo duda,ERP,0,1,22,Baja
+Error de permisos en modulo de consultas del ERP,Correo,0,1,9,Media
+Consulta sobre configuracion de fondo de pantalla y notificaciones,Hardware,0,1,12,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,Red,0,1,20,Baja
+Duda sobre como cambiar la firma del correo corporativo duda,Red,0,1,7,Baja
+Icono de aplicacion desactualizado en el escritorio consulta,Correo,0,1,18,Baja
+Error menor de visualizacion en reporte mensual no urgente,Hardware,0,1,6,Baja
+No puedo sincronizar el calendario en el movil desde esta manana lento,Hardware,1,5,9,Media
+Consulta sobre configuracion de fondo de pantalla y notificaciones consulta,Correo,0,1,10,Baja
+Posible ataque de phishing tras abrir enlace sospechoso en correo,ERP,1,69,12,Alta
+Consulta sobre configuracion de fondo de pantalla y notificaciones,Red,0,1,19,Baja
+La impresora de planta devuelve error de cola de impresion,ERP,0,7,12,Media
+Posible ataque de phishing tras abrir enlace sospechoso en correo,Red,1,77,9,Alta
+Servidor de facturacion caido y todo el departamento bloqueado,ERP,1,31,7,Alta
+La impresora de planta devuelve error de cola de impresion error,ERP,1,1,9,Media
+El cliente de correo tarda varios minutos en cargar carpetas,Correo,1,8,13,Media
+Fallo intermitente al abrir archivo compartido en red local lento,Hardware,0,3,10,Media
+La impresora de planta devuelve error de cola de impresion intermitente,Hardware,0,6,13,Media
+Error menor de visualizacion en reporte mensual no urgente duda,Hardware,0,1,18,Baja
+Duda sobre como cambiar la firma del correo corporativo consulta,Correo,0,1,18,Baja
+Error menor de visualizacion en reporte mensual no urgente duda,Red,0,1,12,Baja
+Perdida de conexion de red en toda la oficina con decenas de usuarios afectados caido,VPN,1,21,17,Alta
+Error menor de visualizacion en reporte mensual no urgente,Correo,0,1,12,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,Correo,0,1,10,Baja
+Error de permisos en modulo de consultas del ERP,Hardware,0,4,16,Media
+Icono de aplicacion desactualizado en el escritorio duda,ERP,0,1,7,Baja
+Solicito acceso a carpeta compartida de lectura consulta,Red,0,1,9,Baja
+Solicito acceso a carpeta compartida de lectura,Hardware,0,1,10,Baja
+Duda sobre como cambiar la firma del correo corporativo,Red,0,1,21,Baja
+Duda sobre como cambiar la firma del correo corporativo consulta,Correo,0,1,9,Baja
+Solicito acceso a carpeta compartida de lectura consulta,Red,0,1,7,Baja
+Duda sobre como cambiar la firma del correo corporativo,Red,0,1,7,Baja
+Duda sobre como cambiar la firma del correo corporativo duda,Red,0,1,16,Baja
+Icono de aplicacion desactualizado en el escritorio duda,Hardware,0,1,17,Baja
+No puedo sincronizar el calendario en el movil desde esta manana error,Correo,0,5,17,Media
+Icono de aplicacion desactualizado en el escritorio,Correo,0,1,8,Baja
+Servidor de facturacion caido y todo el departamento bloqueado,ERP,1,71,8,Alta
+Perdida de conexion de red en toda la oficina con decenas de usuarios afectados caido,VPN,0,38,16,Alta
+Error menor de visualizacion en reporte mensual no urgente consulta,Correo,0,1,10,Baja
+Solicito acceso a carpeta compartida de lectura consulta,Hardware,0,1,15,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones,Correo,0,1,16,Baja
+El cliente de correo tarda varios minutos en cargar carpetas error,VPN,0,7,8,Media
+El cliente de correo tarda varios minutos en cargar carpetas lento,Correo,0,1,17,Media
+Fallo intermitente al abrir archivo compartido en red local,Hardware,0,3,8,Media
+Error menor de visualizacion en reporte mensual no urgente,ERP,0,1,14,Baja
+Error de permisos en modulo de consultas del ERP,ERP,0,6,15,Media
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,VPN,0,1,17,Baja
+El cliente de correo tarda varios minutos en cargar carpetas,ERP,0,9,19,Media
+Icono de aplicacion desactualizado en el escritorio consulta,Correo,0,1,13,Baja
+No puedo sincronizar el calendario en el movil desde esta manana lento,VPN,0,4,17,Media
+Perdida de conexion de red en toda la oficina con decenas de usuarios afectados urgente,VPN,1,78,9,Alta
+Error menor de visualizacion en reporte mensual no urgente consulta,Correo,0,1,9,Baja
+La impresora de planta devuelve error de cola de impresion intermitente,ERP,0,6,9,Media
+Solicito acceso a carpeta compartida de lectura duda,ERP,0,1,21,Baja
+Error de permisos en modulo de consultas del ERP error,Red,0,7,11,Media
+Solicito acceso a carpeta compartida de lectura,Correo,0,1,18,Baja
+Caida total de VPN y no puedo conectarme a reunion urgente con cliente,ERP,1,79,17,Alta
+Icono de aplicacion desactualizado en el escritorio,Correo,0,1,21,Baja
+Base de datos del ERP bloqueada en hora de cierre critico bloqueado,VPN,0,23,20,Alta
+Error de permisos en modulo de consultas del ERP intermitente,Red,0,9,11,Media
+La impresora de planta devuelve error de cola de impresion lento,ERP,0,2,14,Media
+Fallo intermitente al abrir archivo compartido en red local error,ERP,0,8,12,Media
+La impresora de planta devuelve error de cola de impresion,VPN,0,5,18,Media
+Posible ataque de phishing tras abrir enlace sospechoso en correo urgente,VPN,1,78,14,Alta
+Duda sobre como cambiar la firma del correo corporativo duda,Correo,0,1,10,Baja
+Error de permisos en modulo de consultas del ERP lento,VPN,0,3,19,Media
+Error menor de visualizacion en reporte mensual no urgente duda,Red,0,1,6,Baja
+Fallo intermitente al abrir archivo compartido en red local error,ERP,0,4,8,Media
+Error menor de visualizacion en reporte mensual no urgente consulta,Red,0,1,15,Baja
+El cliente de correo tarda varios minutos en cargar carpetas intermitente,ERP,0,9,18,Media
+Error de permisos en modulo de consultas del ERP,Hardware,0,6,19,Media
+Error menor de visualizacion en reporte mensual no urgente,Correo,0,1,14,Baja
+Solicito acceso a carpeta compartida de lectura duda,Correo,0,1,7,Baja
+El cliente de correo tarda varios minutos en cargar carpetas lento,VPN,0,7,14,Media
+La impresora de planta devuelve error de cola de impresion lento,Hardware,1,6,10,Media
+Duda sobre como cambiar la firma del correo corporativo,ERP,0,1,7,Baja
+La impresora de planta devuelve error de cola de impresion intermitente,VPN,0,6,13,Media
+Posible ataque de phishing tras abrir enlace sospechoso en correo bloqueado,VPN,1,47,19,Alta
+Solicito acceso a carpeta compartida de lectura,Red,0,1,11,Baja
+Icono de aplicacion desactualizado en el escritorio,VPN,0,1,22,Baja
+Error menor de visualizacion en reporte mensual no urgente duda,Red,1,1,9,Baja
+Fallo intermitente al abrir archivo compartido en red local lento,Hardware,0,1,19,Media
+Icono de aplicacion desactualizado en el escritorio duda,Hardware,0,1,13,Baja
+Fallo intermitente al abrir archivo compartido en red local lento,VPN,0,2,18,Media
+El cliente de correo tarda varios minutos en cargar carpetas intermitente,ERP,0,9,19,Media
+Consulta sobre configuracion de fondo de pantalla y notificaciones consulta,Correo,0,1,12,Baja
+Perdida de conexion de red en toda la oficina con decenas de usuarios afectados critico,Correo,1,39,8,Alta
+Error de permisos en modulo de consultas del ERP intermitente,Correo,1,8,17,Media
+Icono de aplicacion desactualizado en el escritorio consulta,Red,0,1,16,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones consulta,Red,0,1,13,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,Correo,0,1,17,Baja
+Icono de aplicacion desactualizado en el escritorio duda,Hardware,0,1,14,Baja
+Duda sobre como cambiar la firma del correo corporativo consulta,ERP,0,1,20,Baja
+Posible ataque de phishing tras abrir enlace sospechoso en correo critico,Correo,1,19,8,Alta
+Error menor de visualizacion en reporte mensual no urgente consulta,ERP,0,1,10,Baja
+Duda sobre como cambiar la firma del correo corporativo duda,VPN,0,1,17,Baja
+No puedo sincronizar el calendario en el movil desde esta manana error,ERP,0,5,14,Media
+La impresora de planta devuelve error de cola de impresion error,VPN,0,3,12,Media
+Perdida de conexion de red en toda la oficina con decenas de usuarios afectados critico,VPN,0,38,10,Alta
+El cliente de correo tarda varios minutos en cargar carpetas,Correo,1,1,12,Media
+Icono de aplicacion desactualizado en el escritorio duda,Hardware,0,1,16,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones consulta,ERP,0,1,11,Baja
+Perdida de conexion de red en toda la oficina con decenas de usuarios afectados critico,Correo,0,78,15,Alta
+Fallo intermitente al abrir archivo compartido en red local error,Correo,0,5,15,Media
+Base de datos del ERP bloqueada en hora de cierre critico,Correo,0,32,13,Alta
+Icono de aplicacion desactualizado en el escritorio,Correo,0,1,7,Baja
+Caida total de VPN y no puedo conectarme a reunion urgente con cliente critico,ERP,1,6,14,Alta
+No puedo sincronizar el calendario en el movil desde esta manana intermitente,Red,0,5,8,Media
+Solicito acceso a carpeta compartida de lectura,Red,0,1,6,Baja
+El cliente de correo tarda varios minutos en cargar carpetas lento,VPN,0,1,19,Media
+El cliente de correo tarda varios minutos en cargar carpetas lento,Red,0,8,14,Media
+Error menor de visualizacion en reporte mensual no urgente,ERP,0,1,13,Baja
+Error menor de visualizacion en reporte mensual no urgente consulta,ERP,1,1,12,Baja
+No puedo sincronizar el calendario en el movil desde esta manana lento,Correo,0,4,12,Media
+Solicito acceso a carpeta compartida de lectura,Hardware,0,1,14,Baja
+Solicito acceso a carpeta compartida de lectura consulta,Correo,0,1,10,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones,ERP,0,1,7,Baja
+Duda sobre como cambiar la firma del correo corporativo duda,Correo,0,1,15,Baja
+Servidor de facturacion caido y todo el departamento bloqueado,VPN,1,46,8,Alta
+La impresora de planta devuelve error de cola de impresion,Hardware,0,3,17,Media
+Error menor de visualizacion en reporte mensual no urgente,Hardware,0,1,13,Baja
+Perdida de conexion de red en toda la oficina con decenas de usuarios afectados bloqueado,VPN,0,79,8,Alta
+Base de datos del ERP bloqueada en hora de cierre critico urgente,VPN,1,44,11,Alta
+Duda sobre como cambiar la firma del correo corporativo,Correo,0,1,21,Baja
+No puedo sincronizar el calendario en el movil desde esta manana error,Correo,0,8,8,Media
+Solicito acceso a carpeta compartida de lectura duda,Correo,0,1,13,Baja
+Base de datos del ERP bloqueada en hora de cierre critico urgente,VPN,0,30,15,Alta
+La impresora de planta devuelve error de cola de impresion,Hardware,1,2,12,Media
+No puedo sincronizar el calendario en el movil desde esta manana,ERP,0,5,8,Media
+Duda sobre como cambiar la firma del correo corporativo consulta,Red,0,1,19,Baja
+Posible ataque de phishing tras abrir enlace sospechoso en correo urgente,Red,1,62,11,Alta
+Error menor de visualizacion en reporte mensual no urgente,VPN,1,1,13,Baja
+Duda sobre como cambiar la firma del correo corporativo,Hardware,0,1,7,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones,Hardware,0,1,14,Baja
+La impresora de planta devuelve error de cola de impresion intermitente,Correo,0,1,18,Media
+Consulta sobre configuracion de fondo de pantalla y notificaciones,Correo,0,1,13,Baja
+Posible ataque de phishing tras abrir enlace sospechoso en correo,Red,0,69,19,Alta
+El cliente de correo tarda varios minutos en cargar carpetas error,Correo,0,1,13,Media
+Solicito acceso a carpeta compartida de lectura duda,ERP,0,1,19,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones,ERP,0,1,15,Baja
+Solicito acceso a carpeta compartida de lectura,Red,0,1,14,Baja
+El cliente de correo tarda varios minutos en cargar carpetas intermitente,VPN,0,8,14,Media
+La impresora de planta devuelve error de cola de impresion,ERP,0,8,9,Media
+Error menor de visualizacion en reporte mensual no urgente consulta,Hardware,0,1,7,Baja
+No puedo sincronizar el calendario en el movil desde esta manana lento,ERP,1,1,8,Media
+Icono de aplicacion desactualizado en el escritorio consulta,Correo,0,1,12,Baja
+La impresora de planta devuelve error de cola de impresion error,Red,0,9,11,Media
+Caida total de VPN y no puedo conectarme a reunion urgente con cliente urgente,Red,0,49,13,Alta
+Fallo intermitente al abrir archivo compartido en red local,Red,0,1,11,Media
+La impresora de planta devuelve error de cola de impresion intermitente,Red,0,5,18,Media
+El cliente de correo tarda varios minutos en cargar carpetas error,Red,0,9,11,Media
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,ERP,0,1,13,Baja
+Error menor de visualizacion en reporte mensual no urgente consulta,Correo,0,1,16,Baja
+Icono de aplicacion desactualizado en el escritorio duda,Hardware,0,1,6,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones,VPN,1,1,21,Baja
+El cliente de correo tarda varios minutos en cargar carpetas error,VPN,0,8,19,Media
+Error de permisos en modulo de consultas del ERP error,Correo,0,5,13,Media
+Posible ataque de phishing tras abrir enlace sospechoso en correo critico,ERP,0,24,16,Alta
+Solicito acceso a carpeta compartida de lectura,Correo,0,1,16,Baja
+El cliente de correo tarda varios minutos en cargar carpetas error,Hardware,0,3,15,Media
+Error menor de visualizacion en reporte mensual no urgente,ERP,0,1,21,Baja
+Solicito acceso a carpeta compartida de lectura duda,ERP,0,1,6,Baja
+Error de permisos en modulo de consultas del ERP intermitente,ERP,0,4,14,Media
+Caida total de VPN y no puedo conectarme a reunion urgente con cliente,Red,1,11,17,Alta
+Error de permisos en modulo de consultas del ERP lento,ERP,0,5,17,Media
+Error menor de visualizacion en reporte mensual no urgente duda,Red,0,1,7,Baja
+Fallo intermitente al abrir archivo compartido en red local error,Red,0,2,13,Media
+Duda sobre como cambiar la firma del correo corporativo consulta,Correo,0,1,9,Baja
+Servidor de facturacion caido y todo el departamento bloqueado urgente,VPN,1,58,17,Alta
+No puedo sincronizar el calendario en el movil desde esta manana lento,Correo,1,2,16,Media
+Consulta sobre configuracion de fondo de pantalla y notificaciones consulta,Correo,0,1,17,Baja
+Duda sobre como cambiar la firma del correo corporativo,VPN,0,1,18,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,Red,0,1,9,Baja
+Servidor de facturacion caido y todo el departamento bloqueado bloqueado,ERP,0,41,18,Alta
+Icono de aplicacion desactualizado en el escritorio duda,Hardware,0,1,13,Baja
+Error de permisos en modulo de consultas del ERP,VPN,0,1,10,Media
+La impresora de planta devuelve error de cola de impresion,Correo,0,1,17,Media
+El cliente de correo tarda varios minutos en cargar carpetas intermitente,Red,0,9,8,Media
+Icono de aplicacion desactualizado en el escritorio,VPN,0,1,12,Baja
+Servidor de facturacion caido y todo el departamento bloqueado bloqueado,VPN,1,20,12,Alta
+Error menor de visualizacion en reporte mensual no urgente consulta,Correo,0,1,15,Baja
+No puedo sincronizar el calendario en el movil desde esta manana,ERP,0,2,18,Media
+La impresora de planta devuelve error de cola de impresion lento,ERP,0,3,10,Media
+No puedo sincronizar el calendario en el movil desde esta manana intermitente,Hardware,0,1,16,Media
+Caida total de VPN y no puedo conectarme a reunion urgente con cliente critico,Red,1,10,8,Alta
+Duda sobre como cambiar la firma del correo corporativo consulta,VPN,0,1,18,Baja
+Icono de aplicacion desactualizado en el escritorio,ERP,0,1,15,Baja
+Icono de aplicacion desactualizado en el escritorio consulta,ERP,1,1,12,Baja
+Icono de aplicacion desactualizado en el escritorio consulta,VPN,0,1,20,Baja
+Error menor de visualizacion en reporte mensual no urgente consulta,Hardware,0,1,18,Baja
+Error menor de visualizacion en reporte mensual no urgente consulta,Correo,0,1,13,Baja
+Icono de aplicacion desactualizado en el escritorio consulta,Correo,0,1,19,Baja
+Error menor de visualizacion en reporte mensual no urgente consulta,Correo,0,1,12,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones,Correo,0,1,22,Baja
+No puedo sincronizar el calendario en el movil desde esta manana intermitente,Correo,0,3,9,Media
+La impresora de planta devuelve error de cola de impresion lento,Red,0,7,12,Media
+Duda sobre como cambiar la firma del correo corporativo,Hardware,0,1,7,Baja
+Solicito acceso a carpeta compartida de lectura,VPN,0,1,9,Baja
+Error menor de visualizacion en reporte mensual no urgente duda,Correo,0,1,10,Baja
+El cliente de correo tarda varios minutos en cargar carpetas error,ERP,0,7,17,Media
+Error menor de visualizacion en reporte mensual no urgente duda,Red,0,1,14,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,Correo,1,1,11,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,Red,0,1,9,Baja
+Error menor de visualizacion en reporte mensual no urgente,Correo,0,1,14,Baja
+Icono de aplicacion desactualizado en el escritorio consulta,VPN,1,1,18,Baja
+No puedo sincronizar el calendario en el movil desde esta manana,Hardware,0,2,9,Media
+Error de permisos en modulo de consultas del ERP lento,VPN,0,7,18,Media
+La impresora de planta devuelve error de cola de impresion lento,Hardware,0,7,18,Media
+El cliente de correo tarda varios minutos en cargar carpetas lento,Hardware,1,3,8,Media
+No puedo sincronizar el calendario en el movil desde esta manana,ERP,0,6,12,Media
+Icono de aplicacion desactualizado en el escritorio duda,Correo,0,1,8,Baja
+El cliente de correo tarda varios minutos en cargar carpetas,ERP,0,5,12,Media
+Icono de aplicacion desactualizado en el escritorio,Hardware,0,1,16,Baja
+Duda sobre como cambiar la firma del correo corporativo,Hardware,0,1,16,Baja
+El cliente de correo tarda varios minutos en cargar carpetas,ERP,0,1,11,Media
+Icono de aplicacion desactualizado en el escritorio consulta,Red,0,1,11,Baja
+Solicito acceso a carpeta compartida de lectura,Correo,0,1,16,Baja
+Error de permisos en modulo de consultas del ERP lento,ERP,0,3,12,Media
+Posible ataque de phishing tras abrir enlace sospechoso en correo critico,Red,1,32,14,Alta
+Servidor de facturacion caido y todo el departamento bloqueado urgente,VPN,0,33,9,Alta
+Solicito acceso a carpeta compartida de lectura consulta,Red,0,1,22,Baja
+Error menor de visualizacion en reporte mensual no urgente,Correo,0,1,7,Baja
+La impresora de planta devuelve error de cola de impresion,Hardware,1,6,9,Media
+Consulta sobre configuracion de fondo de pantalla y notificaciones consulta,Red,0,1,9,Baja
+Error de permisos en modulo de consultas del ERP lento,Red,0,9,19,Media
+Consulta sobre configuracion de fondo de pantalla y notificaciones consulta,Red,0,1,9,Baja
+Duda sobre como cambiar la firma del correo corporativo,Hardware,1,1,14,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,VPN,1,1,10,Baja
+Error de permisos en modulo de consultas del ERP lento,ERP,0,8,13,Media
+Icono de aplicacion desactualizado en el escritorio consulta,Correo,0,1,17,Baja
+Solicito acceso a carpeta compartida de lectura,Correo,0,1,20,Baja
+Icono de aplicacion desactualizado en el escritorio duda,Correo,0,1,12,Baja
+Error menor de visualizacion en reporte mensual no urgente duda,Hardware,0,1,12,Baja
+Duda sobre como cambiar la firma del correo corporativo,Red,0,1,22,Baja
+La impresora de planta devuelve error de cola de impresion lento,ERP,0,6,14,Media
+Icono de aplicacion desactualizado en el escritorio consulta,Red,0,1,6,Baja
+Fallo intermitente al abrir archivo compartido en red local error,Correo,0,8,14,Media
+Posible ataque de phishing tras abrir enlace sospechoso en correo urgente,ERP,0,67,10,Alta
+Icono de aplicacion desactualizado en el escritorio consulta,Correo,1,1,13,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones consulta,Correo,0,1,11,Baja
+El cliente de correo tarda varios minutos en cargar carpetas lento,ERP,1,3,11,Media
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,VPN,0,1,10,Baja
+Error menor de visualizacion en reporte mensual no urgente consulta,Hardware,0,1,6,Baja
+Perdida de conexion de red en toda la oficina con decenas de usuarios afectados bloqueado,ERP,1,29,12,Alta
+Caida total de VPN y no puedo conectarme a reunion urgente con cliente critico,VPN,1,11,20,Alta
+No puedo sincronizar el calendario en el movil desde esta manana error,ERP,0,5,17,Media
+Icono de aplicacion desactualizado en el escritorio,Hardware,0,1,19,Baja
+Error de permisos en modulo de consultas del ERP,Red,0,2,11,Media
+La impresora de planta devuelve error de cola de impresion error,Correo,0,1,15,Media
+Error menor de visualizacion en reporte mensual no urgente consulta,Correo,0,1,11,Baja
+El cliente de correo tarda varios minutos en cargar carpetas,Hardware,1,8,15,Media
+Duda sobre como cambiar la firma del correo corporativo consulta,Correo,0,1,14,Baja
+Solicito acceso a carpeta compartida de lectura duda,Red,1,1,12,Baja
+Icono de aplicacion desactualizado en el escritorio,Hardware,0,1,17,Baja
+Icono de aplicacion desactualizado en el escritorio,Correo,0,1,6,Baja
+Solicito acceso a carpeta compartida de lectura,Hardware,0,1,11,Baja
+Error de permisos en modulo de consultas del ERP error,ERP,0,8,9,Media
+Caida total de VPN y no puedo conectarme a reunion urgente con cliente,VPN,1,42,14,Alta
+Error de permisos en modulo de consultas del ERP intermitente,Red,1,9,12,Media
+El cliente de correo tarda varios minutos en cargar carpetas lento,ERP,0,9,16,Media
+Servidor de facturacion caido y todo el departamento bloqueado urgente,VPN,0,30,20,Alta
+Icono de aplicacion desactualizado en el escritorio,Red,0,1,14,Baja
+Icono de aplicacion desactualizado en el escritorio consulta,ERP,0,1,16,Baja
+Solicito acceso a carpeta compartida de lectura,Correo,0,1,19,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones consulta,Hardware,0,1,10,Baja
+Error de permisos en modulo de consultas del ERP lento,Hardware,0,8,8,Media
+Duda sobre como cambiar la firma del correo corporativo consulta,Red,0,1,20,Baja
+Error menor de visualizacion en reporte mensual no urgente,Hardware,0,1,21,Baja
+Solicito acceso a carpeta compartida de lectura,Hardware,0,1,12,Baja
+Solicito acceso a carpeta compartida de lectura duda,Red,0,1,21,Baja
+Posible ataque de phishing tras abrir enlace sospechoso en correo,ERP,1,23,12,Alta
+Consulta sobre configuracion de fondo de pantalla y notificaciones consulta,Hardware,0,1,7,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,ERP,0,1,14,Baja
+Solicito acceso a carpeta compartida de lectura,ERP,0,1,15,Baja
+Error menor de visualizacion en reporte mensual no urgente,Hardware,0,1,17,Baja
+El cliente de correo tarda varios minutos en cargar carpetas error,Correo,0,8,15,Media
+Consulta sobre configuracion de fondo de pantalla y notificaciones consulta,Correo,0,1,18,Baja
+Solicito acceso a carpeta compartida de lectura duda,ERP,1,1,12,Baja
+Duda sobre como cambiar la firma del correo corporativo consulta,Red,0,1,20,Baja
+No puedo sincronizar el calendario en el movil desde esta manana,Hardware,0,9,12,Media
+Error de permisos en modulo de consultas del ERP lento,Hardware,0,1,12,Media
+Error de permisos en modulo de consultas del ERP error,Hardware,0,5,18,Media
+La impresora de planta devuelve error de cola de impresion intermitente,Correo,0,8,19,Media
+La impresora de planta devuelve error de cola de impresion,Correo,0,1,18,Media
+Solicito acceso a carpeta compartida de lectura consulta,ERP,1,1,12,Baja
+Icono de aplicacion desactualizado en el escritorio consulta,ERP,0,1,15,Baja
+Solicito acceso a carpeta compartida de lectura,ERP,0,1,10,Baja
+Error menor de visualizacion en reporte mensual no urgente duda,Correo,0,1,19,Baja
+Error de permisos en modulo de consultas del ERP intermitente,VPN,0,2,14,Media
+Solicito acceso a carpeta compartida de lectura consulta,Correo,0,1,19,Baja
+No puedo sincronizar el calendario en el movil desde esta manana intermitente,Hardware,0,5,19,Media
+Servidor de facturacion caido y todo el departamento bloqueado critico,VPN,1,68,19,Alta
+Icono de aplicacion desactualizado en el escritorio,Correo,0,1,19,Baja
+Posible ataque de phishing tras abrir enlace sospechoso en correo bloqueado,VPN,0,7,17,Alta
+Error de permisos en modulo de consultas del ERP,VPN,1,4,17,Media
+Base de datos del ERP bloqueada en hora de cierre critico bloqueado,ERP,1,47,14,Alta
+Consulta sobre configuracion de fondo de pantalla y notificaciones consulta,Red,0,1,15,Baja
+Duda sobre como cambiar la firma del correo corporativo consulta,Red,0,1,7,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones consulta,Red,1,1,10,Baja
+Solicito acceso a carpeta compartida de lectura consulta,Red,0,1,19,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,Correo,0,1,15,Baja
+Caida total de VPN y no puedo conectarme a reunion urgente con cliente urgente,VPN,0,24,18,Alta
+No puedo sincronizar el calendario en el movil desde esta manana lento,Correo,0,6,17,Media
+Solicito acceso a carpeta compartida de lectura duda,ERP,1,1,17,Baja
+Solicito acceso a carpeta compartida de lectura,Red,0,1,13,Baja
+Solicito acceso a carpeta compartida de lectura duda,Red,0,1,22,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones,Correo,0,1,18,Baja
+Servidor de facturacion caido y todo el departamento bloqueado bloqueado,ERP,0,79,13,Alta
+Consulta sobre configuracion de fondo de pantalla y notificaciones duda,Correo,0,1,8,Baja
+Consulta sobre configuracion de fondo de pantalla y notificaciones consulta,Correo,0,1,6,Baja
+La impresora de planta devuelve error de cola de impresion intermitente,Hardware,0,8,13,Media
+Icono de aplicacion desactualizado en el escritorio consulta,Correo,0,1,15,Baja
+Icono de aplicacion desactualizado en el escritorio,Red,0,1,17,Baja
+Fallo intermitente al abrir archivo compartido en red local lento,Red,1,1,19,Media
+No puedo sincronizar el calendario en el movil desde esta manana lento,Correo,1,5,14,Media
+Caida total de VPN y no puedo conectarme a reunion urgente con cliente,ERP,1,21,9,Alta
+Fallo intermitente al abrir archivo compartido en red local error,ERP,0,7,13,Media
