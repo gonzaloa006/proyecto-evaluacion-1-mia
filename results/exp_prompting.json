@@ -1,0 +1,72 @@
+[
+  {
+    "configuracion": "temp0_seed42_run1",
+    "temperature": 0.0,
+    "seed": 42,
+    "respuesta_agente": {
+      "prioridad_final": "Alta",
+      "sistema_detectado": "VPN",
+      "sla_resumen": "Tiempo de respuesta en 30 minutos; resolución objetivo en 2 horas.",
+      "pasos_resolucion": [
+        "Verificar si el usuario tiene conexión a Internet estable fuera de la VPN.",
+        "Comprobar el estado del concentrador VPN principal (vpn-eu1.empresa.local) y el secundario (vpn-eu2.empresa.local).",
+        "Si el concentrador principal está caído, indicar al usuario que seleccione el perfil de respaldo 'VPN-Backup-EU2' en el cliente FortiClient/GlobalProtect.",
+        "Reiniciar el servicio de red local o renovar la IP mediante ipconfig /release e ipconfig /renew."
+      ],
+      "requiere_escalado": true,
+      "aviso_contexto": "El manual proporciona pasos para errores de conexión y autenticación MFA. La incidencia describe una caída total, lo que sugiere un problema con el concentrador VPN."
+    }
+  },
+  {
+    "configuracion": "temp0_seed42_run2",
+    "temperature": 0.0,
+    "seed": 42,
+    "respuesta_agente": {
+      "prioridad_final": "Alta",
+      "sistema_detectado": "VPN",
+      "sla_resumen": "Tiempo de respuesta en 30 minutos; resolución objetivo en 2 horas.",
+      "pasos_resolucion": [
+        "Verificar si el usuario tiene conexión a Internet estable fuera de la VPN.",
+        "Comprobar el estado del concentrador VPN principal (vpn-eu1.empresa.local) y el secundario (vpn-eu2.empresa.local).",
+        "Si el concentrador principal está caído, indicar al usuario que seleccione el perfil de respaldo 'VPN-Backup-EU2' en el cliente FortiClient/GlobalProtect.",
+        "Reiniciar el servicio de red local o renovar la IP mediante ipconfig /release e ipconfig /renew."
+      ],
+      "requiere_escalado": true,
+      "aviso_contexto": "El manual proporciona pasos para errores de conexión y autenticación MFA. La incidencia describe una caída total, lo que sugiere un problema con el concentrador VPN."
+    }
+  },
+  {
+    "configuracion": "temp08_seed42",
+    "temperature": 0.8,
+    "seed": 42,
+    "respuesta_agente": {
+      "prioridad_final": "Alta",
+      "sistema_detectado": "VPN",
+      "sla_resumen": "Tiempo de respuesta en 30 minutos; resolución objetivo en 2 horas.",
+      "pasos_resolucion": [
+        "Verificar si el usuario tiene conexión a Internet estable fuera de la VPN.",
+        "Comprobar el estado del concentrador VPN principal (vpn-eu1.empresa.local) y el secundario (vpn-eu2.empresa.local).",
+        "Si el concentrador principal está caído, indicar al usuario que seleccione el perfil de respaldo 'VPN-Backup-EU2' en el cliente FortiClient/GlobalProtect.",
+        "Reiniciar el servicio de red local o renovar la IP mediante ipconfig /release e ipconfig /renew."
+      ],
+      "requiere_escalado": true,
+      "aviso_contexto": "El manual proporciona pasos para resoluciones comunes de VPN, incluyendo verificación de conexión a Internet, estado del concentrador y uso de perfiles de respaldo. También menciona un error de autenticación MFA que no parece aplicarse a la descripción de la incidencia."
+    }
+  },
+  {
+    "configuracion": "temp08_seed99",
+    "temperature": 0.8,
+    "seed": 99,
+    "respuesta_agente": {
+      "prioridad_final": "Alta",
+      "sistema_detectado": "VPN",
+      "sla_resumen": "Tiempo de respuesta en 30 minutos; resolucion objetivo en 2 horas.",
+      "pasos_resolucion": [
+        "Verificar la conexión a Internet del usuario.",
+        "Comprobar el estado de los concentradores VPN (vpn-eu1.empresa.local y vpn-eu2.empresa.local)."
+      ],
+      "requiere_escalado": true,
+      "aviso_contexto": "El manual proporciona pasos para diagnosticar y resolver problemas de conexión, incluyendo el uso de perfiles de respaldo y la renovación de la IP.  Si el fallo afecta a múltiples usuarios, se debe escalar al equipo de Redes."
+    }
+  }
+]

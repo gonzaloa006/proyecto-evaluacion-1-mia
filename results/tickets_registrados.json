@@ -1,0 +1,34 @@
+[
+  {
+    "id_ticket": "INC-1B234431",
+    "timestamp": "2026-12-03T13:42:43",
+    "resumen": "Caida total de VPN y no puedo conectarme a reunion urgente con cliente",
+    "prioridad": "Alta",
+    "sistema": "VPN",
+    "plan_accion": "Verificar conexión a Internet estable del usuario.; Comprobar el estado de los concentradores VPN (vpn-eu1.empresa.local y vpn-eu2.empresa.local)."
+  },
+  {
+    "id_ticket": "INC-C40E5414",
+    "timestamp": "2026-12-03T13:44:44",
+    "resumen": "Caida total de VPN y no puedo conectarme a reunion urgente con cliente",
+    "prioridad": "Alta",
+    "sistema": "VPN",
+    "plan_accion": "Verificar si el usuario tiene conexión a Internet estable fuera de la VPN.; Comprobar el estado del concentrador VPN principal (vpn-eu1.empresa.local) y el secundario (vpn-eu2.empresa.local).; Si el concentrador principal está caído, indicar al usuario que seleccione el perfil de respaldo 'VPN-Backup-EU2' en el cliente FortiClient/GlobalProtect.; Reiniciar el servicio de red local o renovar la IP mediante ipconfig /release e ipconfig /renew."
+  },
+  {
+    "id_ticket": "INC-04B7EAF3",
+    "timestamp": "2026-12-03T13:59:16",
+    "resumen": "Caida total de VPN y no puedo conectarme a reunion urgente con cliente",
+    "prioridad": "Alta",
+    "sistema": "VPN",
+    "plan_accion": "Verificar conexión a Internet estable del usuario.; Comprobar el estado de los concentradores VPN (vpn-eu1.empresa.local y vpn-eu2.empresa.local)."
+  },
+  {
+    "id_ticket": "INC-E02AA602",
+    "timestamp": "2026-12-03T14:01:12",
+    "resumen": "Caida total de VPN y no puedo conectarme a reunion urgente con cliente",
+    "prioridad": "Alta",
+    "sistema": "VPN",
+    "plan_accion": "Verificar si el usuario tiene conexión a Internet estable fuera de la VPN.; Comprobar el estado del concentrador VPN principal (vpn-eu1.empresa.local) y el secundario (vpn-eu2.empresa.local).; Si el concentrador principal está caído, indicar al usuario que seleccione el perfil de respaldo 'VPN-Backup-EU2' en el cliente FortiClient/GlobalProtect.; Reiniciar el servicio de red local o renovar la IP mediante ipconfig /release e ipconfig /renew."
+  }
+]

@@ -1,0 +1,127 @@
+{
+  "seed": 42,
+  "distribucion_clases": {
+    "Baja": 324,
+    "Media": 196,
+    "Alta": 80
+  },
+  "modelos": {
+    "Regresion_Logistica": {
+      "accuracy": 0.9833,
+      "precision_macro": 0.9837,
+      "recall_macro": 0.9583,
+      "f1_macro": 0.9694,
+      "f1_alta": 0.9333,
+      "confusion_matrix_labels": [
+        "Baja",
+        "Media",
+        "Alta"
+      ],
+      "confusion_matrix": [
+        [
+          65,
+          0,
+          0
+        ],
+        [
+          0,
+          39,
+          0
+        ],
+        [
+          0,
+          2,
+          14
+        ]
+      ]
+    },
+    "Arbol_Decision": {
+      "accuracy": 0.9833,
+      "precision_macro": 0.9837,
+      "recall_macro": 0.9583,
+      "f1_macro": 0.9694,
+      "f1_alta": 0.9333,
+      "confusion_matrix_labels": [
+        "Baja",
+        "Media",
+        "Alta"
+      ],
+      "confusion_matrix": [
+        [
+          65,
+          0,
+          0
+        ],
+        [
+          0,
+          39,
+          0
+        ],
+        [
+          0,
+          2,
+          14
+        ]
+      ]
+    },
+    "Random_Forest": {
+      "accuracy": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "f1_macro": 1.0,
+      "f1_alta": 1.0,
+      "confusion_matrix_labels": [
+        "Baja",
+        "Media",
+        "Alta"
+      ],
+      "confusion_matrix": [
+        [
+          65,
+          0,
+          0
+        ],
+        [
+          0,
+          39,
+          0
+        ],
+        [
+          0,
+          0,
+          16
+        ]
+      ]
+    },
+    "Red_Neuronal_MLP": {
+      "accuracy": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "f1_macro": 1.0,
+      "f1_alta": 1.0,
+      "confusion_matrix_labels": [
+        "Baja",
+        "Media",
+        "Alta"
+      ],
+      "confusion_matrix": [
+        [
+          65,
+          0,
+          0
+        ],
+        [
+          0,
+          39,
+          0
+        ],
+        [
+          0,
+          0,
+          16
+        ]
+      ]
+    }
+  },
+  "mejor_modelo": "Random_Forest"
+}

@@ -1,0 +1,65 @@
+﻿{
+  "consulta": "Caida total de VPN y no puedo conectarme a reunion urgente con cliente",
+  "ml": {
+    "prioridad_ml": "Alta",
+    "probabilidades": {
+      "Alta": 0.9867,
+      "Baja": 0.0,
+      "Media": 0.0133
+    },
+    "features_usadas": {
+      "texto_incidencia": "Caida total de VPN y no puedo conectarme a reunion urgente con cliente",
+      "sistema": "VPN",
+      "usuario_vip": 1,
+      "usuarios_afectados": 12,
+      "hora_reporte": 10
+    }
+  },
+  "rag_top_k": [
+    {
+      "fuente": "02_manual_vpn.md",
+      "chunk_id": 0,
+      "score": 0.7986,
+      "texto": "´╗┐# Manual de Resoluci├│n de Incidencias VPN Corporativa\n\n## Error de conexi├│n o ca├¡da total de VPN (Error 809 / Timeout)\n1. Verificar si el usuario tiene conexi├│n a Internet estable fuera de la VPN.\n2. Comprobar el estado del concentrador VPN principal (vpn-eu1.empresa.local) y el secundario (vpn-eu2.empresa.local)."
+    },
+    {
+      "fuente": "02_manual_vpn.md",
+      "chunk_id": 1,
+      "score": 0.7695,
+      "texto": "sa.local) y el secundario (vpn-eu2.empresa.local).\n3. Si el concentrador principal est├í ca├¡do, indicar al usuario que seleccione el perfil de respaldo \"VPN-Backup-EU2\" en el cliente FortiClient/GlobalProtect.\n4. Reiniciar el servicio de red local o renovar la IP mediante ipconfig /release e ipconfig /renew."
+    },
+    {
+      "fuente": "02_manual_vpn.md",
+      "chunk_id": 2,
+      "score": 0.7669,
+      "texto": "a IP mediante ipconfig /release e ipconfig /renew.\n5. Si el fallo afecta a m├║ltiples usuarios simult├íneamente, escalar como incidencia de Prioridad Alta al equipo de Redes.\n\n## Error de autenticaci├│n MFA en VPN\n1. Confirmar que la hora del dispositivo m├│vil est├í sincronizada autom├íticamente (un desfase mayor a 30 segundos invalida los c├│digos TOTP)."
+    }
+  ],
+  "respuesta_agente": {
+    "prioridad_final": "Alta",
+    "sistema_detectado": "VPN",
+    "sla_resumen": "Tiempo de respuesta en 30 minutos; resoluci├│n objetivo en 2 horas.",
+    "pasos_resolucion": [
+      "Verificar si el usuario tiene conexi├│n a Internet estable fuera de la VPN.",
+      "Comprobar el estado del concentrador VPN principal (vpn-eu1.empresa.local) y el secundario (vpn-eu2.empresa.local).",
+      "Si el concentrador principal est├í ca├¡do, indicar al usuario que seleccione el perfil de respaldo 'VPN-Backup-EU2' en el cliente FortiClient/GlobalProtect.",
+      "Reiniciar el servicio de red local o renovar la IP mediante ipconfig /release e ipconfig /renew."
+    ],
+    "requiere_escalado": true,
+    "aviso_contexto": "El manual proporciona pasos para errores de conexi├│n y autenticaci├│n MFA. La incidencia describe una ca├¡da total, lo que sugiere un problema con el concentrador VPN."
+  },
+  "raw_llm": "```json\n{\n  \"prioridad_final\": \"Alta\",\n  \"sistema_detectado\": \"VPN\",\n  \"sla_resumen\": \"Tiempo de respuesta en 30 minutos; resoluci├│n objetivo en 2 horas.\",\n  \"pasos_resolucion\": [\n    \"Verificar si el usuario tiene conexi├│n a Internet estable fuera de la VPN.\",\n    \"Comprobar el estado del concentrador VPN principal (vpn-eu1.empresa.local) y el secundario (vpn-eu2.empresa.local).\",\n    \"Si el concentrador principal est├í ca├¡do, indicar al usuario que seleccione el perfil de respaldo 'VPN-Backup-EU2' en el cliente FortiClient/GlobalProtect.\",\n    \"Reiniciar el servicio de red local o renovar la IP mediante ipconfig /release e ipconfig /renew.\"\n  ],\n  \"requiere_escalado\": true,\n  \"aviso_contexto\": \"El manual proporciona pasos para errores de conexi├│n y autenticaci├│n MFA. La incidencia describe una ca├¡da total, lo que sugiere un problema con el concentrador VPN.\"\n}\n```",
+  "ticket": {
+    "id_ticket": "INC-E02AA602",
+    "timestamp": "2026-12-03T14:01:12",
+    "resumen": "Caida total de VPN y no puedo conectarme a reunion urgente con cliente",
+    "prioridad": "Alta",
+    "sistema": "VPN",
+    "plan_accion": "Verificar si el usuario tiene conexi├│n a Internet estable fuera de la VPN.; Comprobar el estado del concentrador VPN principal (vpn-eu1.empresa.local) y el secundario (vpn-eu2.empresa.local).; Si el concentrador principal est├í ca├¡do, indicar al usuario que seleccione el perfil de respaldo 'VPN-Backup-EU2' en el cliente FortiClient/GlobalProtect.; Reiniciar el servicio de red local o renovar la IP mediante ipconfig /release e ipconfig /renew."
+  },
+  "parametros_llm": {
+    "model": "gemma3:4b",
+    "temperature": 0.0,
+    "seed": 42
+  }
+}
