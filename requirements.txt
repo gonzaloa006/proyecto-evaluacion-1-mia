@@ -1,0 +1,8 @@
+﻿ollama
+qdrant-client
+scikit-learn
+pandas
+numpy
+joblib
+pydantic
+python-dotenv
